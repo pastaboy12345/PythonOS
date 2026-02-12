@@ -1,0 +1,4 @@
+MP_REGISTER_MODULE(MP_QSTR_graphics, mp_module_graphics);
+MP_REGISTER_MODULE(MP_QSTR_inputdev, mp_module_inputdev);
+MP_REGISTER_MODULE(MP_QSTR_wm, mp_module_wm);
+MP_REGISTER_MODULE(MP_QSTR_fs, mp_module_fs);

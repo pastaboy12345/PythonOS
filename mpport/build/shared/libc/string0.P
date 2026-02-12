@@ -1,0 +1,9 @@
+build/shared/libc/string0.o: \
+ /home/william/micropython/shared/libc/string0.c \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint-gcc.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h
+ /home/william/micropython/shared/libc/string0.c :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint-gcc.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h :

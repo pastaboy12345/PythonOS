@@ -1,0 +1,123 @@
+build/py/emitinlinextensa.o: \
+ /home/william/micropython/py/emitinlinextensa.c \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint-gcc.h \
+ /usr/include/stdio.h \
+ /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+ /usr/include/features.h /usr/include/features-time64.h \
+ /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+ /usr/include/x86_64-linux-gnu/bits/timesize.h /usr/include/stdc-predef.h \
+ /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+ /usr/include/x86_64-linux-gnu/bits/long-double.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h \
+ /usr/include/x86_64-linux-gnu/bits/types.h \
+ /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+ /usr/include/x86_64-linux-gnu/bits/time64.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+ /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+ /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+ /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+ /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/floatn.h \
+ /usr/include/x86_64-linux-gnu/bits/floatn-common.h /usr/include/string.h \
+ /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+ /usr/include/strings.h /usr/include/assert.h \
+ /home/william/micropython/py/emit.h /home/william/micropython/py/lexer.h \
+ /home/william/micropython/py/mpconfig.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/limits.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h \
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+ /usr/include/x86_64-linux-gnu/bits/pthread_stack_min.h \
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h mpconfigport.h \
+ /usr/include/alloca.h /home/william/micropython/py/qstr.h \
+ /home/william/micropython/py/misc.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h \
+ build/genhdr/qstrdefs.generated.h /home/william/micropython/py/reader.h \
+ /home/william/micropython/py/obj.h \
+ /home/william/micropython/py/mpprint.h \
+ /home/william/micropython/py/runtime0.h \
+ /home/william/micropython/py/scope.h \
+ /home/william/micropython/py/parse.h \
+ /home/william/micropython/py/emitglue.h \
+ /home/william/micropython/py/bc.h /home/william/micropython/py/runtime.h \
+ /home/william/micropython/py/mpstate.h \
+ /home/william/micropython/py/mpthread.h \
+ /home/william/micropython/py/nlr.h \
+ /home/william/micropython/py/objlist.h \
+ /home/william/micropython/py/objexcept.h \
+ /home/william/micropython/py/objtuple.h build/genhdr/root_pointers.h \
+ /home/william/micropython/py/pystack.h \
+ /home/william/micropython/py/cstack.h \
+ /home/william/micropython/py/asmxtensa.h \
+ /home/william/micropython/py/asmbase.h
+ /home/william/micropython/py/emitinlinextensa.c :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint-gcc.h :
+ /usr/include/stdio.h :
+ /usr/include/x86_64-linux-gnu/bits/libc-header-start.h :
+ /usr/include/features.h /usr/include/features-time64.h :
+ /usr/include/x86_64-linux-gnu/bits/wordsize.h :
+ /usr/include/x86_64-linux-gnu/bits/timesize.h /usr/include/stdc-predef.h :
+ /usr/include/x86_64-linux-gnu/sys/cdefs.h :
+ /usr/include/x86_64-linux-gnu/bits/long-double.h :
+ /usr/include/x86_64-linux-gnu/gnu/stubs.h :
+ /usr/include/x86_64-linux-gnu/gnu/stubs-64.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h :
+ /usr/include/x86_64-linux-gnu/bits/types.h :
+ /usr/include/x86_64-linux-gnu/bits/typesizes.h :
+ /usr/include/x86_64-linux-gnu/bits/time64.h :
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h :
+ /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h :
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h :
+ /usr/include/x86_64-linux-gnu/bits/types/__FILE.h :
+ /usr/include/x86_64-linux-gnu/bits/types/FILE.h :
+ /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h :
+ /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h :
+ /usr/include/x86_64-linux-gnu/bits/stdio_lim.h :
+ /usr/include/x86_64-linux-gnu/bits/floatn.h :
+ /usr/include/x86_64-linux-gnu/bits/floatn-common.h /usr/include/string.h :
+ /usr/include/x86_64-linux-gnu/bits/types/locale_t.h :
+ /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h :
+ /usr/include/strings.h /usr/include/assert.h :
+ /home/william/micropython/py/emit.h /home/william/micropython/py/lexer.h :
+ /home/william/micropython/py/mpconfig.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/limits.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h :
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h :
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h :
+ /usr/include/linux/limits.h :
+ /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h :
+ /usr/include/x86_64-linux-gnu/bits/pthread_stack_min.h :
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h mpconfigport.h :
+ /usr/include/alloca.h /home/william/micropython/py/qstr.h :
+ /home/william/micropython/py/misc.h :
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h :
+ build/genhdr/qstrdefs.generated.h /home/william/micropython/py/reader.h :
+ /home/william/micropython/py/obj.h :
+ /home/william/micropython/py/mpprint.h :
+ /home/william/micropython/py/runtime0.h :
+ /home/william/micropython/py/scope.h :
+ /home/william/micropython/py/parse.h :
+ /home/william/micropython/py/emitglue.h :
+ /home/william/micropython/py/bc.h /home/william/micropython/py/runtime.h :
+ /home/william/micropython/py/mpstate.h :
+ /home/william/micropython/py/mpthread.h :
+ /home/william/micropython/py/nlr.h :
+ /home/william/micropython/py/objlist.h :
+ /home/william/micropython/py/objexcept.h :
+ /home/william/micropython/py/objtuple.h build/genhdr/root_pointers.h :
+ /home/william/micropython/py/pystack.h :
+ /home/william/micropython/py/cstack.h :
+ /home/william/micropython/py/asmxtensa.h :
+ /home/william/micropython/py/asmbase.h :

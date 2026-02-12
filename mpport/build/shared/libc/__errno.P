@@ -1,0 +1,3 @@
+build/shared/libc/__errno.o: \
+ /home/william/micropython/shared/libc/__errno.c
+ /home/william/micropython/shared/libc/__errno.c :
